@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+.bady{
+    background-color: antiquewhite;
+    color: aliceblue;
+    
+}
+
+.first-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    width: 50;
+    background-color: black;
+    color: white;
+}
+.box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.box img{
+    width: 60px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: black;
+}
+.box1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 500px;
+    height: 50px;
+    color: rgb(161, 169, 176);
+    cursor: pointer; 
+}
+.box2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 50px;
+    color: silver;
+
+}
+.second-group {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    color: #ccc;
+    padding: 15%;  
+    background-color: #080808;
+}
+.second-group h1{
+    color: white;
+    font-size: 500;
+    font-weight: 100;
+}
+.second-group p{
+    color: #ccc;
+    font-size: 250;
+    font-weight: 100;
+}
+.box3{
+    background-color: brown;
+    color: white;
+    border-radius: 15px;
+    width: 100px;
+    height: 40px;
+    text-align: center;
+    cursor: pointer;
+}
+.kartlar{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-radius: 10px;
+}
+.kart{
+    width: 300px;
+    height: 400px;
+    text-align: center;
+    border-radius: 10px;
+    padding: 20px;
+    color: white;
+}
+.kart img {
+    width: 130%;
+    height: 70%;
+    border-radius: 10px;
+    margin: -100px;
+}
